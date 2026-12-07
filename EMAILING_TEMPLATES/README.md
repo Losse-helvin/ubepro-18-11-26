@@ -10,11 +10,11 @@ Quatre emails HTML autonomes, construits en tables avec styles inline et adaptat
 | 04 — STILL manutention | La bonne solution pour chaque mouvement | Disponibles à l’achat et à la location — une approche adaptée à votre entreprise. |
 
 ## Variables à configurer
-- `{{PRENOM}}`, `{{NOM}}`, `{{ENTREPRISE}}`, `{{EMAIL}}`, `{{TELEPHONE}}` : balises de personnalisation selon la plateforme.
+- `{{NOM}}`, `{{ENTREPRISE}}`, `{{EMAIL}}`, `{{TELEPHONE}}` : balises de personnalisation selon la plateforme. La personnalisation par prénom a été retirée.
 Les images HTML utilisent maintenant des URLs HTTPS absolues vers les médias officiels publiés par UbePro, Paritel, STILL et Wikimedia Commons pour le logo STILL. Elles ne dépendent plus d’un placeholder de base URL. Les assets locaux restent dans les dossiers `assets/` comme copie de travail; les liens distants devront être contrôlés avant campagne, car leur disponibilité dépend des hébergeurs des marques.
 - `{{ADRESSE_EXPEDITEUR}}`, `{{EMAIL_CONTACT}}` : adresse postale et contact réels de l’expéditeur.
 - `{{LIEN_DESINSCRIPTION}}` : URL générée par l’outil de routage, conformément à ses exigences; ne pas envoyer le placeholder.
-- `{{LIEN_VIE_EN_LIGNE}}` : URL de la version navigateur générée par la plateforme.
+- Chaque campagne affiche désormais un lien « visualisez la version en ligne » centré en tête, vers le chemin de kit fourni. La répétition de ce lien dans le pied de page a été retirée. Logos et photos sont tous cliquables et renvoient vers la landing page trackée de la campagne.
 
 ## Personnalisation et intégration
 1. Importer chaque fichier `index.html` comme HTML personnalisé dans l’outil d’emailing.
