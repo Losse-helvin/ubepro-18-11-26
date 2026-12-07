@@ -11,14 +11,14 @@ Quatre emails HTML autonomes, construits en tables avec styles inline et adaptat
 
 ## Variables à configurer
 - `{{PRENOM}}`, `{{NOM}}`, `{{ENTREPRISE}}`, `{{EMAIL}}`, `{{TELEPHONE}}` : balises de personnalisation selon la plateforme.
-- `{{ASSET_BASE_URL}}` : remplacer par le domaine HTTPS public où sont hébergés les fichiers de chaque dossier `assets/`. **Le remplacer dans chaque `index.html` par l’URL publique correspondante avant envoi** (par exemple un domaine CDN/serveur réellement contrôlé). Les images locales incluses facilitent l’hébergement; le placeholder ne constitue pas une URL utilisable.
+Les images HTML utilisent maintenant des URLs HTTPS absolues vers les médias officiels publiés par UbePro, Paritel, STILL et Wikimedia Commons pour le logo STILL. Elles ne dépendent plus d’un placeholder de base URL. Les assets locaux restent dans les dossiers `assets/` comme copie de travail; les liens distants devront être contrôlés avant campagne, car leur disponibilité dépend des hébergeurs des marques.
 - `{{ADRESSE_EXPEDITEUR}}`, `{{EMAIL_CONTACT}}` : adresse postale et contact réels de l’expéditeur.
 - `{{LIEN_DESINSCRIPTION}}` : URL générée par l’outil de routage, conformément à ses exigences; ne pas envoyer le placeholder.
 - `{{LIEN_VIE_EN_LIGNE}}` : URL de la version navigateur générée par la plateforme.
 
 ## Personnalisation et intégration
 1. Importer chaque fichier `index.html` comme HTML personnalisé dans l’outil d’emailing.
-2. Héberger le contenu du dossier `assets/` sur HTTPS, remplacer les références `https://{{ASSET_BASE_URL}}/` par l’URL réelle du dossier. Le logo Paritel est un mot-symbole texte typographique, pas un fichier officiel téléchargé.
+2. Les images sont appelées en HTTPS depuis les ressources officielles référencées dans chaque template. Les assets locaux constituent des copies de travail; si vous préférez un hébergement contrôlé, téléversez-les sur votre CDN HTTPS et remplacez chaque `src` par son URL publique vérifiée. Le logo Paritel est un mot-symbole texte typographique.
 3. Remplacer les variables par la syntaxe native de l’outil. Configurer l’expéditeur, les coordonnées, les liens de campagne et la désinscription.
 4. Vérifier destination et suivi du CTA; confirmer toute condition d’offre et l’éligibilité Paritel avant diffusion.
 5. Contrôler les variantes texte brut, les liens, l’expéditeur et les en-têtes de désinscription dans la plateforme.
@@ -27,9 +27,10 @@ Quatre emails HTML autonomes, construits en tables avec styles inline et adaptat
 Tester le HTML importé dans Gmail web/mobile, Outlook Windows/web, Apple Mail et Yahoo; vérifier images désactivées, mode sombre, lecture mobile, rendu VML du CTA et substitution de chaque variable. Un aperçu navigateur ne simule pas ces clients. Les images et la balance texte/image ne garantissent pas la délivrabilité : SPF, DKIM, DMARC, réputation, consentement/base légale et qualité de liste restent à contrôler.
 
 ## Sources et provenance des visuels
-- Sécurité et identité UbePro : ressources graphiques déjà présentes dans ce dépôt (`devis-securite/img`, `comparer-caisse-enregistreuse-commerce-2025/img`). La photo industrielle et la photo de commerce sont des assets locaux déjà présents dans le dépôt. Vérifier les droits/licences pour votre usage et publier ces fichiers sur un hébergement HTTPS contrôlé avant campagne.
-- STILL : logo SVG et photos des trois matériels copiés depuis `template-mailjet/still/img/` (ressources incluses dans l’ancien template du dépôt). Nouvelle composition, différente de sa structure en hero et rangée de trois cartes de l’ancien email.
-- Paritel : arguments issus de la page officielle https://www.paritel.fr/internet/fibre-optique/fibre-cybersecurisee (accès fibre, sécurité réseau/terminaux et secours 4G sous conditions). Le dossier d’assets contient une photo de travail d’équipe provenant du dépôt; aucun logo image officiel n’est inclus, le nom est présenté en texte.
+- Sécurité et identité UbePro : le logo est chargé depuis `https://www.ubepro.fr/securite-telesurveillance/img/Ubepro-rouge.png`. Les photos sont aussi reliées aux médias de la page officielle Sécurité/Télésurveillance. Des copies de travail locales sont conservées dans `assets/`.
+- STILL : le logo utilise la miniature PNG Wikimedia Commons du logo STILL et les trois produits sont liés à leurs images de pages produits officielles sur `data.still.de`. Les sources sont indiquées dans les attributs `src` des images; des copies du dépôt restent sous `assets/`.
+- Paritel : argumentaire et photo directement référencés depuis la page officielle https://www.paritel.fr/internet/fibre-optique/fibre-cybersecurisee. Le logo Paritel est un mot-symbole texte typographique, pas un fichier officiel téléchargé.
+- Les images distantes sont désormais des URLs absolues HTTPS; une vérification automatisée a confirmé cette forme mais pas la disponibilité réseau des serveurs médias. Contrôler chaque URL dans les boîtes email cibles avant diffusion. Respecter les droits d’usage de chaque ressource.
 
 Voir les README de chaque dossier pour l’objet, le préheader et les instructions locales. La grille d’évaluation heuristique et les corrections sont consignées dans [`QUALITY_REVIEW.md`](QUALITY_REVIEW.md).
 

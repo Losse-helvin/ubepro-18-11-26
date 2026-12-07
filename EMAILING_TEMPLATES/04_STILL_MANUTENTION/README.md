@@ -4,4 +4,4 @@
 **Préheader :** Disponibles à l’achat et à la location — une approche adaptée à votre entreprise.
 
 ## Intégration
-Remplacez `{{ASSET_BASE_URL}}` par l'URL HTTPS publique de l'asset folder et hébergez les fichiers de `assets/` sous ce chemin. Remplacez les variables de personnalisation/coordonnées et configurez les liens de désinscription et de version en ligne dans votre plateforme. Vérifiez les liens et l'éligibilité avant envoi. Images issues du dépôt UbePro / des ressources du template STILL existant.
+Les images sont appelées depuis des URLs HTTPS absolues vers les médias de la marque; les copies locales de `assets/` peuvent être hébergées sur votre propre CDN si souhaité. Remplacez les variables de personnalisation/coordonnées et configurez les liens de désinscription et de version en ligne dans votre plateforme. Vérifiez les liens et l'éligibilité avant envoi. Les sources publiques exactes sont indiquées dans les attributs `src` de `index.html`; vérifiez leur disponibilité et leurs droits avant envoi.
