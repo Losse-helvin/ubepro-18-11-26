@@ -3465,3 +3465,107 @@ html, body {
 overflow: auto !important;
 }
 .form-autonome { margin: 0 0 15px; }
+
+/* Multi-select cards: clear selected state and accessible keyboard focus. */
+.material-choice-hint {
+  margin: 8px 0 14px;
+  color: #475467;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.material-choice-grid {
+  gap: 10px;
+}
+.material-choice-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 320px;
+  max-width: 100%;
+  min-height: 70px;
+  margin: 8px !important;
+  padding: 6px !important;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+}
+.material-choice-card .check-custom-2-2 {
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: 300px;
+  height: 54px;
+  margin: 0;
+  border-color: #e5e7eb;
+  background-color: #f7f8fa;
+  background-position: 12px center;
+  background-size: 38px 38px;
+}
+.material-choice-card .check-label-custom-2-3 {
+  max-width: calc(100% - 72px);
+  margin-left: 36px;
+  line-height: 1.25;
+  pointer-events: none;
+}
+.material-choice-card.is-selected {
+  border-color: #dc0f1a;
+  background-color: #fff7f7;
+  box-shadow: 0 0 0 2px rgba(220, 15, 26, .12);
+}
+.material-choice-card.is-selected::after {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  background: #dc0f1a;
+  color: #fff;
+  content: "✓";
+  font: bold 15px/1 Arial, sans-serif;
+}
+.material-choice-input {
+  position: absolute !important;
+  z-index: 2 !important;
+  top: 50%;
+  left: 50%;
+  width: 1px !important;
+  height: 1px !important;
+  margin: 0 !important;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  opacity: 0 !important;
+}
+.material-choice-card:focus-within {
+  outline: 3px solid rgba(56, 152, 236, .65);
+  outline-offset: 2px;
+}
+.material-choice-error {
+  margin: 0 0 12px;
+  color: #b42318;
+  font-size: 14px;
+  font-weight: 600;
+}
+.material-choice-error[hidden] {
+  display: none !important;
+}
+@media screen and (max-width: 479px) {
+  .material-choice-grid .gred-secu-1,
+  .material-choice-grid .gred-secu-2 {
+    flex-flow: column;
+    width: 100%;
+  }
+  .material-choice-card {
+    width: min(100%, 320px);
+    margin: 6px 0 !important;
+  }
+}
+.material-choice-card.is-selected .check-custom-2-2.check-custom-24 { background-image: url('img/anonyme.png') !important; }
+.material-choice-card.is-selected .check-custom-2-2.check-custom-25 { background-image: url('img/camera-de-surveillance.png') !important; }
+.material-choice-card.is-selected .check-custom-2-2.check-custom-26 { background-image: url('img/camera-de-securite_1.png') !important; }
+.material-choice-card.is-selected .check-custom-2-2.check-custom-28 { background-image: url('img/employe.png') !important; }
+.material-choice-card.is-selected .check-custom-2-2.check-custom-29 { background-image: url('img/Sans-titre.svg') !important; }
