@@ -1745,3 +1745,305 @@ html, body {
 overflow: auto !important;
 }
 .form-autonome { margin: 0 0 15px; }
+
+/* STILL page refresh — cleaner editorial hierarchy, clearer product photography. */
+:root {
+  --still-orange: #f96915;
+  --still-ink: #1c242c;
+  --still-muted: #5c6672;
+  --still-line: #e5e8ec;
+  --still-surface: #f4f6f8;
+}
+body {
+  color: var(--still-ink);
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+.logo-still {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 28px;
+}
+.logo-still a { display: inline-flex; align-items: center; }
+.logo-still img { display: block; width: 150px; height: auto; }
+.logo-still span {
+  color: var(--still-muted);
+  font-size: 13px;
+  letter-spacing: .04em;
+}
+.still-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  max-width: 1200px;
+  min-height: 370px;
+  margin: 0 auto;
+  padding: 34px 28px 42px;
+}
+.still-hero-copy { flex: 1 1 48%; max-width: 560px; }
+.still-eyebrow {
+  margin: 0 0 12px;
+  color: var(--still-orange);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.still-hero h1 {
+  max-width: 540px;
+  margin: 0 0 18px;
+  color: var(--still-ink);
+  font-size: clamp(34px, 4vw, 54px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -.035em;
+}
+.still-hero-copy > p:not(.still-eyebrow) {
+  max-width: 520px;
+  margin: 0 0 24px;
+  color: var(--still-muted);
+  font-size: 17px;
+  line-height: 1.65;
+}
+.still-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 6px;
+  background: var(--still-orange);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .18s ease, transform .18s ease;
+}
+.still-hero-cta:hover { background: #d95109; transform: translateY(-1px); }
+.still-hero-media {
+  flex: 0 1 48%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f4f6f8;
+}
+.still-hero-media img {
+  display: block;
+  width: 100%;
+  max-width: 490px;
+  height: 340px;
+  object-fit: contain;
+  object-position: center;
+}
+.background-still {
+  min-height: 0;
+  margin: 0;
+  padding: 34px 24px 46px;
+  background: var(--still-surface);
+  background-image: none;
+}
+.formulaire-still-2 {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 22px;
+  border: 1px solid var(--still-line);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(28, 36, 44, .08);
+}
+.formulaire-tout.still { width: 100%; }
+.formulaire-etape.still {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 8px 12px;
+}
+.etape-question.still {
+  margin: 0 auto 24px;
+  color: var(--still-ink);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.radio-block-custom-1-2.still {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  margin: 0;
+}
+.radio-content-custom-1.still {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--still-line);
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.radio-content-custom-1.still:hover {
+  border-color: #f6a070;
+  box-shadow: 0 8px 22px rgba(28, 36, 44, .08);
+  transform: translateY(-2px);
+}
+.radio-content-custom-1.still:has(.w--redirected-checked) {
+  border: 2px solid var(--still-orange);
+  box-shadow: 0 0 0 3px rgba(249, 105, 21, .13);
+}
+.radio-content-custom-1.still:focus-within { outline: 3px solid rgba(249, 105, 21, .35); outline-offset: 2px; }
+.radio-custom-1.still,
+.radio-custom-1.still.still-2,
+.radio-custom-1.still.still-3 {
+  display: block;
+  width: 100%;
+  height: 190px;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background-color: #f6f7f8;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.radio-custom-1.still {
+  background-image: url('https://data.still.de/assets/products/Vehicles/Electric_Forklift_Trucks/RXE_10_16C/images/STILL_Fahrzeuge_Elektro-Stapler_RXE_10-16C_Teaser_800x800.png?w=1920&fit=max&fm=webp&s=06503519e7547dcac3f4caf99c4f3a65');
+  background-size: 170px 170px;
+}
+.radio-custom-1.still.still-2,
+.radio-custom-1.still.still-3 { background-size: 175px 175px; }
+.radio-label-custom-1.still-manutention-from {
+  position: static;
+  display: block;
+  width: auto;
+  margin: 12px 4px 3px;
+  color: var(--still-ink);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  transform: none;
+}
+.etape-bouton-2 { margin-top: 24px; }
+.bouton-precedent-2.still,
+.bouton-suivant-2.still,
+.bouton-valider.still {
+  min-height: 46px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--still-orange);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.bouton-precedent-2.still:hover,
+.bouton-suivant-2.still:hover,
+.bouton-valider.still:hover { background: #d95109; }
+.reponse-choix-unique.still {
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  border: 1px solid var(--still-line);
+  border-radius: 8px;
+  background: #fff;
+}
+.reponse-choix-unique.still:has(input:checked) {
+  border-color: var(--still-orange);
+  background: #fff8f4;
+}
+.still-range {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 76px 28px 80px;
+}
+.still-range-heading { max-width: 690px; margin: 0 auto 34px; text-align: center; }
+.still-range-heading h2 {
+  margin: 0 0 12px;
+  color: var(--still-ink);
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.15;
+}
+.still-range-heading > p:last-child {
+  margin: 0;
+  color: var(--still-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.still-range-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.still-product-card {
+  overflow: hidden;
+  border: 1px solid var(--still-line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(28, 36, 44, .055);
+}
+.still-product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 260px;
+  padding: 16px;
+  background: #f5f6f7;
+}
+.still-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.still-product-copy { padding: 20px 22px 24px; }
+.still-product-index {
+  color: var(--still-orange);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+.still-product-copy h3 { margin: 8px 0; color: var(--still-ink); font-size: 20px; line-height: 1.25; }
+.still-product-copy p { margin: 0; color: var(--still-muted); font-size: 14px; line-height: 1.6; }
+.still-range-note {
+  margin: 28px 0 0;
+  padding: 16px 20px;
+  border-left: 4px solid var(--still-orange);
+  border-radius: 4px;
+  background: #fff8f4;
+  color: var(--still-ink);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.footer-still {
+  margin: 0;
+  padding: 20px 24px;
+  background: #20262d;
+}
+.titre-2-still-footer { font-size: 13px; line-height: 1.7; }
+.link-41 { color: #fff; text-underline-offset: 3px; }
+@media screen and (max-width: 767px) {
+  .logo-still { padding: 15px 18px; }
+  .logo-still span { max-width: 48%; text-align: right; font-size: 11px; }
+  .still-hero { flex-direction: column; align-items: stretch; gap: 24px; min-height: 0; padding: 34px 18px 30px; }
+  .still-hero-copy { max-width: none; }
+  .still-hero-media { min-height: 230px; }
+  .still-hero-media img { height: 250px; }
+  .background-still { padding: 22px 14px 32px; }
+  .formulaire-still-2 { padding: 20px 12px; border-radius: 14px; }
+  .formulaire-etape.still { padding: 6px 4px; }
+  .radio-block-custom-1-2.still { grid-template-columns: 1fr; gap: 10px; }
+  .radio-custom-1.still,
+  .radio-custom-1.still.still-2,
+  .radio-custom-1.still.still-3 { height: 180px; }
+  .still-range { padding: 54px 18px; }
+  .still-range-grid { grid-template-columns: 1fr; gap: 16px; }
+  .still-product-image { height: 260px; }
+  .footer-still { padding: 18px 16px; }
+}
