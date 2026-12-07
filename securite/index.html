@@ -161,19 +161,21 @@ src="https://www.facebook.com/tr?id=2555334021252967&ev=PageView&noscript=1"
             </div>
             <div data-form="step" class="etape-2 vehicule-form-2">
               <div data-go-to="etape-mail" data-answer="step-4" class="etape-content form-blobale form-mobile-security">
-                <div class="titre-assurance-iard titre-vehicules-1">Quel type de matériel souhaitez-vous installer ?</div>
-                <div class="grid-vehicule-2 grid-secu-1">
-                  <div class="gred-secu-1"><label class="w-checkbox check-content-custom-2 check-content-custom-3">
-                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-24"></div><input type="checkbox" name="reponse_4_1" data-checkbox="1" data-name="reponse_4_1" style="opacity:0;position:absolute;z-index:-1"><span class="check-label-custom-2-3 w-form-label" for="reponse_4_1">Alarme <br>anti-intrusion</span>
-                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3">
-                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-25"></div><input type="checkbox" name="reponse_4_2" data-name="reponse_4_2" style="opacity:0;position:absolute;z-index:-1"><span class="check-label-custom-2-3 w-form-label" for="reponse_4_2">Caméras de sécurité</span>
-                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3">
-                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-26"></div><input type="checkbox" name="reponse_4_3" data-name="reponse_4_3" style="opacity:0;position:absolute;z-index:-1"><span class="check-label-custom-2-3 w-form-label" for="reponse_4_3">télésurveillance</span>
+                <div id="materials-title" class="titre-assurance-iard titre-vehicules-1">Quel type de matériel souhaitez-vous installer ?</div>
+                <p id="materials-hint" class="material-choice-hint">Plusieurs choix possibles : sélectionnez toutes les solutions qui vous intéressent.</p>
+                <p id="materials-error" class="material-choice-error" role="alert" aria-live="polite" hidden>Veuillez sélectionner au moins un type de matériel pour continuer.</p>
+                <div class="grid-vehicule-2 grid-secu-1 material-choice-grid" role="group" aria-labelledby="materials-title" aria-describedby="materials-hint materials-error">
+                  <div class="gred-secu-1"><label class="w-checkbox check-content-custom-2 check-content-custom-3 material-choice-card">
+                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-24"></div><input id="reponse_4_1" class="material-choice-input" type="checkbox" name="reponse_4_1" data-checkbox="1" data-name="reponse_4_1" aria-label="Alarme anti-intrusion"><span class="check-label-custom-2-3 w-form-label">Alarme <br>anti-intrusion</span>
+                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3 material-choice-card">
+                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-25"></div><input id="reponse_4_2" class="material-choice-input" type="checkbox" name="reponse_4_2" data-name="reponse_4_2" aria-label="Caméras de sécurité"><span class="check-label-custom-2-3 w-form-label">Caméras de sécurité</span>
+                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3 material-choice-card">
+                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-26"></div><input id="reponse_4_3" class="material-choice-input" type="checkbox" name="reponse_4_3" data-name="reponse_4_3" aria-label="Télésurveillance"><span class="check-label-custom-2-3 w-form-label">Télésurveillance</span>
                     </label></div>
-                  <div class="gred-secu-2"><label class="w-checkbox check-content-custom-2 check-content-custom-3">
-                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-28"></div><input type="checkbox" name="reponse_4_4" data-name="reponse_4_4" style="opacity:0;position:absolute;z-index:-1"><span class="check-label-custom-2-3 w-form-label" for="reponse_4_4">Contrôle d&#x27;accès</span>
-                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3">
-                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-29"></div><input type="checkbox" name="reponse_4_5" data-name="reponse_4_5" style="opacity:0;position:absolute;z-index:-1"><span class="check-label-custom-2-3 w-form-label" for="reponse_4_5">Je souhaite être conseillé (e)</span>
+                  <div class="gred-secu-2"><label class="w-checkbox check-content-custom-2 check-content-custom-3 material-choice-card">
+                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-28"></div><input id="reponse_4_4" class="material-choice-input" type="checkbox" name="reponse_4_4" data-name="reponse_4_4" aria-label="Contrôle d’accès"><span class="check-label-custom-2-3 w-form-label">Contrôle d&#x27;accès</span>
+                    </label><label class="w-checkbox check-content-custom-2 check-content-custom-3 material-choice-card">
+                      <div class="w-checkbox-input w-checkbox-input--inputType-custom check-custom-2-2 check-custom-29"></div><input id="reponse_4_5" class="material-choice-input" type="checkbox" name="reponse_4_5" data-name="reponse_4_5" aria-label="Je souhaite être conseillé(e)"><span class="check-label-custom-2-3 w-form-label">Je souhaite être conseillé(e)</span>
                     </label></div>
                 </div>
                 <div class="etape-bouton assurance-iard">
@@ -446,6 +448,7 @@ src="https://www.facebook.com/tr?id=2555334021252967&ev=PageView&noscript=1"
   
   <script src="script.js" defer></script>
 <script src="lead-handler.js" defer></script>
-<script src="verification-sms.js" defer></script>
+  <script src="verification-sms.js" defer></script>
+  <script src="material-selection.js" defer></script>
 </body>
 </html>
