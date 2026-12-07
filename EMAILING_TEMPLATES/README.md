@@ -31,4 +31,6 @@ Tester le HTML importé dans Gmail web/mobile, Outlook Windows/web, Apple Mail e
 - STILL : logo SVG et photos des trois matériels copiés depuis `template-mailjet/still/img/` (ressources incluses dans l’ancien template du dépôt). Nouvelle composition, différente de sa structure en hero et rangée de trois cartes de l’ancien email.
 - Paritel : arguments issus de la page officielle https://www.paritel.fr/internet/fibre-optique/fibre-cybersecurisee (accès fibre, sécurité réseau/terminaux et secours 4G sous conditions). Le dossier d’assets contient une photo de travail d’équipe provenant du dépôt; aucun logo image officiel n’est inclus, le nom est présenté en texte.
 
-Voir les README de chaque dossier pour l’objet, le préheader et les instructions locales.
+Voir les README de chaque dossier pour l’objet, le préheader et les instructions locales. La grille d’évaluation heuristique et les corrections sont consignées dans [`QUALITY_REVIEW.md`](QUALITY_REVIEW.md).
+
+Pour les emails UbePro, le logo rouge et la palette `#022433` / `#dc0f1a` ont été repris des références locales de la page Sécurité/Télésurveillance indiquée. Les campagnes Paritel et STILL gardent des palettes distinctes.
