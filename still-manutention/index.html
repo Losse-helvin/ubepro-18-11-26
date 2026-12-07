@@ -69,15 +69,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   
   <header class="logo-still"><a href="https://www.ubepro.fr/still-manutention/" aria-label="UbePro — STILL manutention"><img src="img/unnamed_1.png" width="150" height="42" alt="STILL"></a><span>Solutions de manutention pour les professionnels</span></header>
-  <section class="still-hero" aria-labelledby="still-page-title">
-    <div class="still-hero-copy">
-      <p class="still-eyebrow">MANUTENTION · STILL</p>
-      <h1 id="still-page-title">Le bon équipement pour chaque mouvement</h1>
-      <p>Chariots élévateurs, gerbeurs électriques et transpalettes : présentez-nous votre besoin et recevez des propositions adaptées à votre activité.</p>
-      <a class="still-hero-cta" href="#demande">Décrire mon besoin <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="still-hero-media"><img src="https://data.still.de/assets/products/Vehicles/Electric_Forklift_Trucks/RXE_10_16C/images/STILL_Fahrzeuge_Elektro-Stapler_RXE_10-16C_Teaser_800x800.png?w=1920&amp;fit=max&amp;fm=webp&amp;s=06503519e7547dcac3f4caf99c4f3a65" width="600" height="460" alt="Chariot élévateur électrique STILL RXE" fetchpriority="high"></div>
-  </section>
   <div id="demande" class="background-still">
     <div class="formulaire-still-2">
       <div class="formulaire-tout still form-autonome">
@@ -92,15 +83,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <input type="hidden" name="question_2" value="Quel mode d'acquisition envisagez-vous ?">
             </div>
             <div class="question-contenu">
-              <div class="etape-question still">Afin de recevoir des offres sur mesure, merci de répondre à ces questions.<br><br> Quel type de matériel de manutention recherchez-vous ?</div>
+              <div id="equipment-title" class="etape-question still">Quel type de matériel de manutention recherchez-vous ?</div><p id="equipment-hint" class="still-equipment-hint">Un ou plusieurs choix possibles.</p><p id="equipment-error" class="still-equipment-error" role="alert" aria-live="polite" hidden>Sélectionnez au moins un équipement pour continuer.</p>
             </div>
-            <div class="radio-block-custom-1-2 still"><label class="radio-content-custom-1 still w-radio">
-                <div class="w-form-formradioinput w-form-formradioinput--inputType-custom radio-custom-1 still w-radio-input"></div><input type="radio" name="reponse_1" data-radio-delay="100" data-name="reponse_1" required="" data-radio-skip="true" style="opacity:0;position:absolute;z-index:-1" value="Chariot élévateur"><span class="radio-label-custom-1 still-manutention-from w-form-label">Chariot élévateur</span>
-              </label><label class="radio-content-custom-1 still w-radio">
-                <div class="w-form-formradioinput w-form-formradioinput--inputType-custom radio-custom-1 still still-2 w-radio-input"></div><input type="radio" name="reponse_1" data-name="reponse_1" style="opacity:0;position:absolute;z-index:-1" value="Gerbeur électrique"><span class="radio-label-custom-1 still-manutention-from w-form-label">Gerbeur électrique</span>
-              </label><label class="radio-content-custom-1 still w-radio">
-                <div class="w-form-formradioinput w-form-formradioinput--inputType-custom radio-custom-1 still still-3 w-radio-input"></div><input type="radio" name="reponse_1" data-name="reponse_1" style="opacity:0;position:absolute;z-index:-1" value="Transpalette électrique"><span class="radio-label-custom-1 still-manutention-from w-form-label">Transpalette électrique</span>
-              </label></div>
+            <div class="radio-block-custom-1-2 still still-equipment-grid" role="group" aria-labelledby="equipment-title" aria-describedby="equipment-hint equipment-error">
+              <label class="still-equipment-card w-checkbox">
+                <div class="w-checkbox-input w-checkbox-input--inputType-custom radio-custom-1 still w-checkbox-input-still"></div><input id="still-equipment-forklift" class="still-equipment-checkbox" type="checkbox" name="reponse_1_1" data-name="reponse_1_1" aria-label="Chariot élévateur"><span class="still-label-equipment w-form-label">Chariot élévateur</span>
+              </label>
+              <label class="still-equipment-card w-checkbox">
+                <div class="w-checkbox-input w-checkbox-input--inputType-custom radio-custom-1 still still-2 w-checkbox-input-still"></div><input id="still-equipment-stacker" class="still-equipment-checkbox" type="checkbox" name="reponse_1_2" data-name="reponse_1_2" aria-label="Gerbeur électrique"><span class="still-label-equipment w-form-label">Gerbeur électrique</span>
+              </label>
+              <label class="still-equipment-card w-checkbox">
+                <div class="w-checkbox-input w-checkbox-input--inputType-custom radio-custom-1 still still-3 w-checkbox-input-still"></div><input id="still-equipment-pallet-truck" class="still-equipment-checkbox" type="checkbox" name="reponse_1_3" data-name="reponse_1_3" aria-label="Transpalette électrique"><span class="still-label-equipment w-form-label">Transpalette électrique</span>
+              </label>
+            </div>
             <div class="etape-bouton-2">
               <a data-form="back-btn" href="#" class="bouton-precedent-2 still w-button">Précédent</a>
               <a data-form="next-btn" href="#" class="bouton-suivant-2 still w-button">Suivant</a>
@@ -175,6 +170,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </div>
   </div>
+  <section class="still-hero" aria-labelledby="still-page-title">
+    <div class="still-hero-copy">
+      <p class="still-eyebrow">MANUTENTION · STILL</p>
+      <h1 id="still-page-title">Le bon équipement pour chaque mouvement</h1>
+      <p>Chariots élévateurs, gerbeurs électriques et transpalettes : présentez-nous votre besoin et recevez des propositions adaptées à votre activité.</p>
+      <a class="still-hero-cta" href="#demande">Décrire mon besoin <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="still-hero-media"><img src="https://data.still.de/assets/products/Vehicles/Electric_Forklift_Trucks/RXE_10_16C/images/STILL_Fahrzeuge_Elektro-Stapler_RXE_10-16C_Teaser_800x800.png?w=1920&amp;fit=max&amp;fm=webp&amp;s=06503519e7547dcac3f4caf99c4f3a65" width="600" height="460" alt="Chariot élévateur électrique STILL RXE" fetchpriority="high"></div>
+  </section>
   <section class="still-range" aria-labelledby="still-range-title">
     <div class="still-range-heading">
       <p class="still-eyebrow">UNE GAMME POUR VOS FLUX</p>
@@ -204,5 +208,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <script src="script.js" defer></script>
 <script src="lead-handler.js" defer></script>
 <script src="verification-sms.js" defer></script>
+<script src="equipment-selection.js" defer></script>
 </body>
 </html>

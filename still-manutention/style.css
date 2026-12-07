@@ -2047,3 +2047,111 @@ body {
   .still-product-image { height: 260px; }
   .footer-still { padding: 18px 16px; }
 }
+
+/* The enquiry form is deliberately the first section after the brand header. */
+.still-equipment-hint {
+  margin: -14px 0 20px;
+  color: var(--still-muted);
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.still-equipment-error {
+  margin: -10px 0 16px;
+  color: #b42318;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+.still-equipment-error[hidden] { display: none !important; }
+.still-equipment-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  margin: 0;
+}
+.still-equipment-card {
+  position: relative;
+  box-sizing: border-box;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 12px !important;
+  border: 1px solid var(--still-line);
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.still-equipment-card:hover {
+  border-color: #f6a070;
+  box-shadow: 0 8px 22px rgba(28, 36, 44, .08);
+  transform: translateY(-2px);
+}
+.still-equipment-card.is-selected {
+  border: 2px solid var(--still-orange);
+  background: #fff8f4;
+  box-shadow: 0 0 0 3px rgba(249, 105, 21, .13);
+}
+.still-equipment-card.is-selected::after {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--still-orange);
+  color: #fff;
+  content: "✓";
+  font: bold 16px/1 Arial, sans-serif;
+}
+.still-equipment-card:focus-within { outline: 3px solid rgba(249, 105, 21, .35); outline-offset: 2px; }
+.still-equipment-checkbox {
+  position: absolute !important;
+  z-index: 2 !important;
+  top: 12px;
+  left: 12px;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  opacity: 0 !important;
+}
+.still-equipment-card .w-checkbox-input-still {
+  box-sizing: border-box;
+  width: 100% !important;
+  height: 184px !important;
+  margin: 0 !important;
+  border: 0;
+  border-radius: 9px;
+  background-color: #f4f6f8;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.still-label-equipment {
+  display: block;
+  margin: 12px 4px 3px;
+  color: var(--still-ink);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  pointer-events: none;
+}
+@media screen and (max-width: 767px) {
+  .still-equipment-grid { grid-template-columns: 1fr; gap: 10px; }
+  .still-equipment-card { display: grid !important; grid-template-columns: 120px 1fr; align-items: center; gap: 12px; padding: 8px !important; }
+  .still-equipment-card .w-checkbox-input-still { height: 100px !important; }
+  .still-label-equipment { margin: 8px; text-align: left; }
+}
+.still-equipment-card.is-selected .radio-custom-1.still:not(.still-2):not(.still-3) {
+  background-image: url('https://data.still.de/assets/products/Vehicles/Electric_Forklift_Trucks/RXE_10_16C/images/STILL_Fahrzeuge_Elektro-Stapler_RXE_10-16C_Teaser_800x800.png?w=1920&fit=max&fm=webp&s=06503519e7547dcac3f4caf99c4f3a65') !important;
+}
+.still-equipment-card.is-selected .radio-custom-1.still.still-2 { background-image: url('img/still_shop_produkt_exv_700x700_1_.jpg') !important; }
+.still-equipment-card.is-selected .radio-custom-1.still.still-3 { background-image: url('img/still_shop_ech-12c_heckdiagonale_700x700_2_.jpeg') !important; }
